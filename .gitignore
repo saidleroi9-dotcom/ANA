@@ -1,0 +1,22 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+private/
+
+# MetaTrader local/build artifacts
+*.ex5
+*.log
+*.dat
+Tester/
+Logs/
+Profiles/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
